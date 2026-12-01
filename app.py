@@ -337,6 +337,6 @@ with tab_carte:
                               icon=folium.Icon(color=couleur, icon="truck", prefix="fa")
                               ).add_to(groupe)
             groupe.add_to(carte)
-        folium.LayerControl(collapsed=False).add_to(carte)
+        folium.LayerControl(collapsed=False, position="bottomleft").add_to(carte)
 
-        components.html(carte._repr_html_(), height=620)
+        components.html(carte.get_root().render(), height=600)
